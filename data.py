@@ -1,6 +1,6 @@
-"""Vector Search & ANN Libraries Directory — curated registry.
+"""Vector Search & ANN Libraries Directory: curated registry.
 
-A catalog of **approximate-nearest-neighbor (ANN) / vector-search libraries** —
+A catalog of **approximate-nearest-neighbor (ANN) / vector-search libraries** -
 the embeddable indexes and algorithms (HNSW graphs, trees, quantization) that
 power similarity search.
 
@@ -44,7 +44,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public ANN / vector-search libraries (links only).
+# Registry: curated, public ANN / vector-search libraries (links only).
 # Licenses verified to best effort; uncertain ones omitted.
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
@@ -55,7 +55,7 @@ TOOLS: list[Tool] = [
          tags=("hnsw", "header-only", "popular")),
     Tool("nmslib", "nmslib", Category.graph_hnsw,
          "https://github.com/nmslib/nmslib", True, "Apache-2.0",
-         note="Non-Metric Space Library — fast ANN across many methods.",
+         note="Non-Metric Space Library: fast ANN across many methods.",
          tags=("ann", "non-metric")),
     Tool("Voyager", "Spotify", Category.graph_hnsw,
          "https://github.com/spotify/voyager", True, "Apache-2.0",
@@ -114,4 +114,12 @@ TOOLS: list[Tool] = [
          "https://github.com/antgroup/vsag", True, "Apache-2.0",
          note="C++ library with HGraph for dense vectors and SINDI for sparse vectors.",
          tags=("graph", "sparse", "dense", "hgraph")),
+    Tool("in-memory-vector-index", "Amarel-Taylor-Scott", Category.other,
+         "https://github.com/Amarel-Taylor-Scott/in-memory-vector-index", True, "MIT",
+         note="Zero-dependency pure-Python in-memory cosine search with exact brute-force and multi-probe random-projection LSH ANN.",
+         tags=("python", "lsh", "cosine", "multi-probe", "zero-deps")),
+    Tool("org-brain-generator", "Teleion Labs", Category.other,
+         "https://github.com/Amarel-Taylor-Scott/org-brain-generator", True, "MIT",
+         note="Pure-stdlib 384-d hybrid vector + SQLite FTS5 BM25 RRF retrieval and Analog 0-100 Org Brain engine (70% default usable confidence).",
+         tags=("python", "hybrid", "bm25", "rrf", "sqlite", "org-brain")),
 ]

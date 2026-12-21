@@ -1,4 +1,4 @@
-"""Vector Search & ANN Libraries Directory — CLI."""
+"""Vector Search & ANN Libraries Directory: CLI."""
 
 from __future__ import annotations
 
