@@ -1,0 +1,28 @@
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:Amarel-Taylor-Scott/in-memory-vector-index", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:Amarel-Taylor-Scott/mcp-servers-directory", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:antgroup/vsag", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:datastax/jvector", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:facebookresearch/faiss", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:falconn-lib/falconn", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:google-research/google-research", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:lmcinnes/pynndescent", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:microsoft/diskann", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:microsoft/sptag", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:nmslib/hnswlib", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:nmslib/nmslib", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:nvidia/cuvs", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:spotify/annoy", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:spotify/voyager", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:unum-cloud/usearch", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "to": "github:yahoojapan/ngt", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory/README.md#quick-start", "to": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory/data.py", "to": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory/main.py", "to": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory/report.py", "to": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory/tests", "to": "github:Amarel-Taylor-Scott/vector-search-ann-libs-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
